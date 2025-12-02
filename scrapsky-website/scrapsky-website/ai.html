@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ScrapSky | AI Features</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="nav-left">
+        <div class="logo-mark">SS</div>
+        <div>
+          <div class="logo-text">ScrapSky</div>
+          <div style="font-size: 0.7rem; color: #9ca3af;">
+            Turn scrap into smarter global deals.
+          </div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="auctions.html">Live Auctions</a>
+        <a href="ai.html">AI Features</a>
+        <a href="dashboards.html">Dashboards</a>
+        <a href="bid.html">Bid Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-hero">
+      <h1>AI Pricing & Risk Assistant (MVP)</h1>
+      <p class="page-subtitle">
+        This page demonstrates ScrapSky’s AI engine: it suggests price ranges using historical data,
+        market heat, and quality. In a full build, this becomes a trained ML model.
+      </p>
+    </section>
+
+    <section class="grid grid-2">
+      <div class="card">
+        <h2>1. Load Example Auction (optional)</h2>
+        <select id="ai-example-auction"
+          style="margin-top:0.4rem; width:100%; padding:0.45rem; border-radius:0.5rem;">
+          <option value="">Select an auction from Live Auctions…</option>
+          <!-- options added by script.js -->
+        </select>
+        <p class="page-subtitle" style="margin-top:0.6rem;">
+          Choosing an auction will auto-fill the model inputs based on that lot’s metal, tonnage, and
+          market heat.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>2. Run AI Price Suggestion</h2>
+        <form id="ai-form" style="display:flex; flex-direction:column; gap:0.7rem; margin-top:0.8rem;">
+          <div>
+            <label>Metal / Grade</label><br />
+            <select id="ai-metal" required style="width:100%; padding:0.45rem; border-radius:0.5rem;">
+              <option value="">Select metal…</option>
+              <option value="copper">Copper #2</option>
+              <option value="steel">Shredded Steel / HMS</option>
+              <option value="aluminum">Aluminum Zorba</option>
+            </select>
+          </div>
+
+          <div>
+            <label>Tonnage (t)</label><br />
+            <input id="ai-tons" type="number" min="1" step="0.1" placeholder="e.g., 25"
+              style="width:100%; padding:0.45rem; border-radius:0.5rem;" required />
+          </div>
+
+          <div>
+            <label>Market Heat (1–5)</label><br />
+            <input id="ai-market" type="range" min="1" max="5" value="3" style="width:100%;" />
+          </div>
+
+          <div>
+            <label>Quality / Contamination</label><br />
+            <select id="ai-quality" style="width:100%; padding:0.45rem; border-radius:0.5rem;">
+              <option value="clean">Clean / Well sorted</option>
+              <option value="light">Light contamination</option>
+              <option value="heavy">Heavy contamination</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn secondary" style="width:fit-content;">
+            Get AI Price Suggestion
+          </button>
+        </form>
+
+        <div id="ai-output" style="margin-top:1rem; font-size:0.9rem; color:#e5e7eb;">
+          <em>Fill the form and click the button to see a demo AI suggestion.</em>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>ScrapSky MVP • AI Engine Demo</footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/script.js"></script>
+</body>
+</html>

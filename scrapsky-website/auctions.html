@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ScrapSky | Live Auctions</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="nav-left">
+        <div class="logo-mark">SS</div>
+        <div>
+          <div class="logo-text">ScrapSky</div>
+          <div style="font-size: 0.7rem; color: #9ca3af;">
+            Turn scrap into smarter global deals.
+          </div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="auctions.html">Live Auctions</a>
+        <a href="ai.html">AI Features</a>
+        <a href="dashboards.html">Dashboards</a>
+        <a href="bid.html">Bid Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-hero">
+      <h1>Live Auctions (Demo)</h1>
+      <p class="page-subtitle">
+        These auctions are generated from ScrapSky’s mock data file to simulate the marketplace:
+        containerized lots, locations, live bidding levels, and time remaining.
+      </p>
+    </section>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Metal</th>
+            <th>Weight</th>
+            <th>Location</th>
+            <th>Container</th>
+            <th>Current Bid</th>
+            <th>Bids</th>
+            <th>Closes In</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="auctions-body">
+          <!-- Filled by script.js -->
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>ScrapSky MVP • Live Auctions</footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/script.js"></script>
+</body>
+</html>

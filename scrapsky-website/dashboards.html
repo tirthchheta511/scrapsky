@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ScrapSky | Dashboards</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="nav-left">
+        <div class="logo-mark">SS</div>
+        <div>
+          <div class="logo-text">ScrapSky</div>
+          <div style="font-size: 0.7rem; color: #9ca3af;">
+            Turn scrap into smarter global deals.
+          </div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="auctions.html">Live Auctions</a>
+        <a href="ai.html">AI Features</a>
+        <a href="dashboards.html">Dashboards</a>
+        <a href="bid.html">Bid Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-hero">
+      <h1>Operations & Market Dashboard (MVP)</h1>
+      <p class="page-subtitle">
+        This dashboard uses the same mock data powering Live Auctions and the AI engine,
+        demonstrating how ScrapSky exposes real-time KPIs to suppliers, buyers, and admins.
+      </p>
+    </section>
+
+    <section class="grid grid-3 cards-kpi">
+      <div class="card kpi">
+        <h3>Total GMV</h3>
+        <p id="kpi-gmv" class="kpi-value">$0</p>
+        <span class="kpi-label">Lifetime GMV (demo)</span>
+      </div>
+      <div class="card kpi">
+        <h3>Containers this month</h3>
+        <p id="kpi-containers" class="kpi-value">0</p>
+        <span class="kpi-label">Closed containers</span>
+      </div>
+      <div class="card kpi">
+        <h3>Avg price lift</h3>
+        <p id="kpi-lift" class="kpi-value">0%</p>
+        <span class="kpi-label">Above supplier min</span>
+      </div>
+      <div class="card kpi">
+        <h3>Avg bids / auction</h3>
+        <p id="kpi-bids" class="kpi-value">0</p>
+        <span class="kpi-label">Bid depth</span>
+      </div>
+      <div class="card kpi">
+        <h3>CO₂ saved</h3>
+        <p id="kpi-co2" class="kpi-value">0 t</p>
+        <span class="kpi-label">Estimated from tonnage</span>
+      </div>
+    </section>
+
+    <section class="grid grid-2" style="margin-top:2rem;">
+      <div class="card">
+        <h2>Copper #2 Auction Price Trend</h2>
+        <canvas id="chart-copper" height="180"></canvas>
+      </div>
+      <div class="card">
+        <h2>Metal Price Comparison</h2>
+        <canvas id="chart-compare" height="180"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <footer>ScrapSky MVP • Dashboards & Data</footer>
+
+  <!-- Order matters: Chart.js first, then your scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="assets/data.js"></script>
+  <script src="assets/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ScrapSky | Home</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="nav-left">
+        <div class="logo-mark">SS</div>
+        <div>
+          <div class="logo-text">ScrapSky</div>
+          <div style="font-size: 0.7rem; color: #9ca3af;">
+            Turn scrap into smarter global deals.
+          </div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="auctions.html">Live Auctions</a>
+        <a href="ai.html">AI Features</a>
+        <a href="dashboards.html">Dashboards</a>
+        <a href="bid.html">Bid Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-hero">
+      <h1>ScrapSky – AI-Powered Scrap Auctions (MVP)</h1>
+      <p class="page-subtitle">
+        ScrapSky is a B2B marketplace where verified suppliers list containerized scrap metal,
+        and global buyers compete in 24-hour auctions. This MVP demonstrates the core concept:
+        live auction data, an AI pricing assistant, and analytics dashboards.
+      </p>
+    </section>
+
+    <section class="grid grid-2">
+      <div class="card">
+        <h2>Live Auctions</h2>
+        <p>
+          Explore mock auctions generated from our data file. This simulates the real marketplace
+          experience, including container size, locations, current bids, and time remaining.
+        </p>
+        <button class="btn" onclick="location.href='auctions.html'">View Live Auctions</button>
+      </div>
+
+      <div class="card">
+        <h2>AI Pricing Assistant</h2>
+        <p>
+          Try our demo AI engine that suggests price ranges using historical metal prices,
+          market heat, and quality/contamination levels. In a full product, this becomes a
+          trained ML pricing model.
+        </p>
+        <button class="btn secondary" onclick="location.href='ai.html'">
+          Open AI Features
+        </button>
+      </div>
+
+      <div class="card">
+        <h2>Dashboards & Data</h2>
+        <p>
+          See how ScrapSky would expose key KPIs like GMV, containers moved, price lift,
+          and CO₂ savings, plus price trends across metals.
+        </p>
+        <button class="btn secondary" onclick="location.href='dashboards.html'">
+          View Dashboards
+        </button>
+      </div>
+
+      <div class="card">
+        <h2>Bid Demo (Interaction)</h2>
+        <p>
+          Simulate placing bids as a buyer. These bids are stored locally in your browser only to
+          illustrate user interaction – no backend, no real money.
+        </p>
+        <button class="btn" onclick="location.href='bid.html'">Go to Bid Demo</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>ScrapSky MVP • Home</footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/script.js"></script>
+</body>
+</html>

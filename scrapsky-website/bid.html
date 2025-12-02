@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ScrapSky | Bid Demo</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="nav-left">
+        <div class="logo-mark">SS</div>
+        <div>
+          <div class="logo-text">ScrapSky</div>
+          <div style="font-size: 0.7rem; color: #9ca3af;">
+            Turn scrap into smarter global deals.
+          </div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="auctions.html">Live Auctions</a>
+        <a href="ai.html">AI Features</a>
+        <a href="dashboards.html">Dashboards</a>
+        <a href="bid.html">Bid Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-hero">
+      <h1>Bid Demo (Buyer Interaction)</h1>
+      <p class="page-subtitle">
+        This page simulates how a verified buyer would place bids on ScrapSky auctions.
+        Bids here are stored only in your browser session and are meant to demonstrate interaction
+        for the MVP.
+      </p>
+    </section>
+
+    <section class="grid grid-2">
+      <div class="card">
+        <h2>Place a Demo Bid</h2>
+        <form id="bid-form" style="display:flex; flex-direction:column; gap:0.7rem; margin-top:0.6rem;">
+          <div>
+            <label>Select Auction</label><br />
+            <select id="bid-auction" required style="width:100%;">
+              <option value="">Choose an auction…</option>
+              <!-- options will be filled from data.js -->
+            </select>
+          </div>
+
+          <div>
+            <label>Your Company (optional)</label><br />
+            <input id="bid-name" type="text" placeholder="e.g., SkyMetals Trading LLC" />
+          </div>
+
+          <div>
+            <label>Bid Amount (USD per ton)</label><br />
+            <input id="bid-amount" type="number" min="1" step="1" placeholder="e.g., 6500" required />
+          </div>
+
+          <button type="submit" class="btn">
+            Place Demo Bid
+          </button>
+        </form>
+        <p class="page-subtitle" style="margin-top:0.8rem;">
+          In the full product, this flow would be tied to KYC, escrow, and real-time auction updates.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Recent Demo Bids (This Session)</h2>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Auction</th>
+                <th>Buyer</th>
+                <th>Bid (USD/t)</th>
+              </tr>
+            </thead>
+            <tbody id="bid-history-body">
+              <tr>
+                <td colspan="4" style="color:#9ca3af; font-size:0.85rem;">
+                  No demo bids yet.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="page-subtitle" style="margin-top:0.8rem;">
+          These records live only in your current browser session and reset when you refresh the page.
+          They are meant to illustrate how ScrapSky would log bidding history.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>ScrapSky MVP • Bid Demo</footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/script.js"></script>
+</body>
+</html>
